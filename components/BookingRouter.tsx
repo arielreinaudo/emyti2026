@@ -30,7 +30,7 @@ const DICT = {
     q: '¿En qué área necesitas enfocarte?',
     metabolica: 'Medicina Nutricional y Metabólica',
     metabolicaDesc: 'Salud hormonal, nutrición y optimización metabólica.',
-    estres: 'Evaluación y Entrenamiento para Control del Estrés',
+    estres: 'Evaluación y Entrenamiento Anti-Estrés',
     estresDesc: 'Regulación del sistema nervioso y coherencia cardíaca.',
     integrado: 'Evaluación Nutricional y Metabólica',
     integradoDesc: 'Evaluación de parámetros metabólicos y composición corporal.',
@@ -42,7 +42,7 @@ const DICT = {
     eneagramaDesc: 'Para comprender patrones de carácter, motivaciones profundas y toma de decisiones.',
     estres_virtual: 'Manejo del Estrés Virtual (Programa Base de Calma y Regulación Corporal)',
     estres_virtualDesc: 'Para quienes sienten estrés, tensión corporal, mente acelerada, sueño liviano o dificultad para recuperar la calma.',
-    acupuntura: 'Evaluación Energética y Acupuntura',
+    acupuntura: 'Acupuntura Clínica Integral - Pack de 3 sesiones',
     acupunturaDesc: 'Equilibrio energético y tratamiento de dolor crónico.',
     noteEn: 'Nota: Las consultas en inglés están limitadas actualmente a medicina Metabólica / Funcional con la Dra. Ortiz.',
     paymentNote: 'Importes expresados en Dólares Americanos, pagaderos en Dólares o Pesos Argentinos al precio del dólar oficial venta.',
@@ -74,7 +74,7 @@ const DICT = {
     q: 'Which area do you need to focus on?',
     metabolica: 'Nutritional and Metabolic Medicine',
     metabolicaDesc: 'Hormonal health, nutrition, and metabolic optimization.',
-    estres: 'Stress Control Evaluation and Training',
+    estres: 'Anti-Stress Evaluation and Training',
     estresDesc: 'Nervous system regulation and heart coherence.',
     integrado: 'Nutritional and Metabolic Evaluation',
     integradoDesc: 'Assessment of metabolic parameters and body composition.',
@@ -86,7 +86,7 @@ const DICT = {
     eneagramaDesc: 'To understand character patterns, deep motivations, and decision-making.',
     estres_virtual: 'Virtual Stress Management (Calm and Body Regulation Base Program)',
     estres_virtualDesc: 'For those who feel stress, body tension, racing mind, light sleep, or difficulty recovering calm.',
-    acupuntura: 'Energy Evaluation and Acupuncture',
+    acupuntura: 'Comprehensive Clinical Acupuncture - 3-Session Pack',
     acupunturaDesc: 'Energy balance and chronic pain treatment.',
     noteEn: 'Note: English consultations are currently limited to Metabolic / Functional medicine with Dr. Ortiz.',
     paymentNote: 'Amounts expressed in US Dollars, payable in Dollars or Argentine Pesos at the official dollar rate.',
@@ -198,7 +198,7 @@ const BookingRouter: React.FC<BookingRouterProps> = ({ initialState, initialLang
         if (area === 'dra') return '$80';
         if (area === 'ariel') return '$60';
         if (area === 'integrado') return '$80';
-        if (area === 'acupuntura') return '$80';
+        if (area === 'acupuntura') return '$120';
       }
     }
     return null;

@@ -46,8 +46,8 @@ const TRANSLATIONS = {
       sub: 'Opciones puntuales o programas de transformación profunda.',
       cards: [
         { id: 'evaluacion_metabolica', title: 'Evaluación Nutricional y Metabólica', lead: 'Dra. Adriana Ortiz + Ariel Reinaudo', type: 'Salud Integral', desc: 'Evaluación personalizada de parámetros metabólicos y composición corporal', features: ['Atención en Rosario', 'Composición corporal', 'Vitaminas y Minerales'], cta: 'Ver más' },
-        { id: 'acupuntura', title: 'Evaluación Energética y Acupuntura', lead: 'Dra. Adriana Ortiz + Ariel Reinaudo', type: 'Acupuntura', desc: 'Tratamiento del dolor y reequilibrio homeostático mediante técnicas milenarias.', features: ['Atención en Rosario', 'Manejo del dolor', 'Regulación biológica'], cta: 'Ver más' },
-        { id: 'estres', title: 'Evaluación y Entrenamiento para Control del Estrés', lead: 'Ariel Reinaudo', type: 'Manejo de Estrés', desc: 'Para quienes conviven con ansiedad, burnout o síntomas psicosomáticos persistentes.', features: ['Atención en Rosario', 'Entrenamiento Vagal', 'Regulación Emocional', 'Solo Español'], cta: 'Ver más' },
+        { id: 'acupuntura', title: 'Acupuntura Clínica Integral - Pack de 3 sesiones', lead: 'Dra. Adriana Ortiz + Ariel Reinaudo', type: 'Acupuntura', desc: 'Tratamiento del dolor y reequilibrio homeostático mediante técnicas milenarias.', features: ['Atención en Rosario', 'Manejo del dolor', 'Regulación biológica'], cta: 'Ver más' },
+        { id: 'estres', title: 'Evaluación y Entrenamiento Anti-Estrés', lead: 'Ariel Reinaudo', type: 'Manejo de Estrés', desc: 'Para quienes conviven con ansiedad, burnout o síntomas psicosomáticos persistentes.', features: ['Atención en Rosario', 'Entrenamiento Vagal', 'Regulación Emocional'], cta: 'Ver más' },
         { id: 'metabolica', title: 'Medicina Nutricional y Metabólica', lead: 'Dra. Adriana Ortiz', type: 'Salud Funcional', desc: 'Para quienes buscan balance hormonal, salud digestiva o longevidad metabólica.', features: ['Laboratorios funcionales', 'Protocolo nutricional', 'Atención virtual en Español o Ingles'], cta: 'Ver más' },
         { id: 'estres_virtual', title: 'Programa Base de Calma y Regulación Corporal', lead: 'Ariel Reinaudo', type: 'MANEJO DEL ESTRÉS VIRTUAL', desc: 'Para quienes sienten estrés, tensión corporal, mente acelerada, sueño liviano o dificultad para recuperar calma durante el día.', features: ['Atención virtual en Español', 'Prácticas guiadas de respiración y relajación', 'Técnicas de atención plena y autoinducción', 'Indicaciones prácticas autónomas para el hogar'], cta: 'Ver más' },
         { id: 'coherencia_vfc', title: 'Evaluación y Entrenamiento en Coherencia Cardíaca (VFC)', lead: 'Ariel Reinaudo', type: 'COHERENCIA CARDIACA', desc: 'Para quienes sienten estrés, ansiedad, sueño liviano o dificultad para recuperar calma y foco en el día a día.', features: ['Atención virtual en Español', 'Entrenamiento guiado con biofeedback', 'Protocolo de práctica (con o sin wearables)', 'Seguimiento por indicadores simples'], cta: 'Ver más' },
@@ -122,8 +122,8 @@ const TRANSLATIONS = {
         infoUrl: 'https://webilution.ac-page.com/metabolismorosario'
       },
       acupuntura: {
-        title: "Evaluación Energética y Acupuntura (Presencial)",
-        description: "Tratamiento integral del dolor y reequilibrio homeostático mediante técnicas milenarias de la Medicina Tradicional China. Un enfoque natural para regular las funciones biológicas y recuperar el bienestar físico y emocional.",
+        title: "Acupuntura Clínica Integral - Pack de 3 sesiones (Presencial)",
+        description: "Tratamiento integral del dolor y reequilibrio homeostático mediante técnicas de la Medicina Tradicional China para recuperar el bienestar físico y emocional. Incluye 3 sesiones, las dos primeras en semanas consecutivas y la tercera dentro de los 15 días posteriores a la segunda.",
         servicesTitle: "Servicios incluidos en la consulta",
         services: [
           "Evaluación energética completa",
@@ -140,9 +140,9 @@ const TRANSLATIONS = {
         ],
         investmentTitle: "Inversión",
         investment: [
-          "$80 USD",
-          "Si sos miembro activo, tenés 30% de descuento.",
-          "Importes expresados en Dólares Americanos, pagaderos en Dólares o Pesos Argentinos al precio del dólar oficial venta."
+          "$120 USD por el pack completo.",
+          "Si sos miembro activo, tenés un 30% de descuento.",
+          "Importes expresados en dólares americanos, pagaderos en dólares o pesos argentinos al tipo de cambio oficial vendedor."
         ],
         cta: "Agendar ahora",
         info: 'Más Información',
@@ -404,8 +404,8 @@ const TRANSLATIONS = {
       sub: 'Specific options or deep transformation programs.',
       cards: [
         { id: 'evaluacion_metabolica', title: 'Nutritional and Metabolic Evaluation', lead: 'Dr. Adriana Ortiz + Ariel Reinaudo', type: 'Holistic Health', desc: 'Personalized assessment of metabolic parameters and body composition', features: ['Care in Rosario', 'Body composition', 'Vitamins and Minerals'], cta: 'See more' },
-        { id: 'acupuntura', title: 'Energy Evaluation and Acupuncture', lead: 'Dr. Adriana Ortiz + Ariel Reinaudo', type: 'Acupuncture', desc: 'Pain treatment and homeostatic rebalancing through ancient techniques.', features: ['Care in Rosario', 'Pain management', 'Biological regulation'], cta: 'See more' },
-        { id: 'estres', title: 'Stress Control Evaluation and Training', lead: 'Ariel Reinaudo', type: 'Stress Management', desc: 'For those living with anxiety, burnout, or persistent psychiatrist symptoms.', features: ['Care in Rosario', 'Vagal Training', 'Emotional Regulation', 'Spanish Only'], cta: 'See more' },
+        { id: 'acupuntura', title: 'Comprehensive Clinical Acupuncture - 3-Session Pack', lead: 'Dr. Adriana Ortiz + Ariel Reinaudo', type: 'Acupuncture', desc: 'Pain treatment and homeostatic rebalancing through ancient techniques.', features: ['Care in Rosario', 'Pain management', 'Biological regulation'], cta: 'See more' },
+        { id: 'estres', title: 'Anti-Stress Evaluation and Training', lead: 'Ariel Reinaudo', type: 'Stress Management', desc: 'For those living with anxiety, burnout, or persistent psychiatrist symptoms.', features: ['Care in Rosario', 'Vagal Training', 'Emotional Regulation'], cta: 'See more' },
         { id: 'metabolica', title: 'Nutritional and Metabolic Medicine', lead: 'Dr. Adriana Ortiz', type: 'Functional Health', desc: 'For those seeking hormonal balance, digestive health, or metabolic longevity.', features: ['Functional labs', 'Nutritional protocol', 'Virtual care in Spanish or English'], cta: 'See more' },
         { id: 'estres_virtual', title: 'Calm and Body Regulation Base Program', lead: 'Ariel Reinaudo', type: 'VIRTUAL STRESS MANAGEMENT', desc: 'For those who feel stress, body tension, racing mind, light sleep, or difficulty recovering calm during the day.', features: ['Spanish Virtual Care', 'Guided breathing and relaxation practices', 'Simple mindfulness and self-induction techniques', 'Practical guidelines to repeat at home autonomously'], cta: 'See more' },
         { id: 'coherencia_vfc', title: 'Heart Coherence Assessment and Training (HRV)', lead: 'Ariel Reinaudo', type: 'HEART COHERENCE', desc: 'For those who feel stress, anxiety, light sleep or difficulty recovering calm and focus on a daily basis.', features: ['Spanish Virtual Care', 'Guided biofeedback training', 'Practice protocol (with or without wearables)', 'Follow-up by simple indicators'], cta: 'See more' },
@@ -480,8 +480,8 @@ const TRANSLATIONS = {
         infoUrl: 'https://webilution.ac-page.com/metabolismorosario'
       },
       acupuntura: {
-        title: "Acupuncture and Energy Assessment (In-person)",
-        description: "Comprehensive pain treatment and homeostatic rebalancing through ancient Traditional Chinese Medicine techniques. A natural approach to regulate biological functions and recover physical and emotional well-being.",
+        title: "Comprehensive Clinical Acupuncture - 3-Session Pack (In-person)",
+        description: "Comprehensive pain treatment and homeostatic rebalancing through Traditional Chinese Medicine techniques to recover physical and emotional well-being. Includes 3 sessions: the first two in consecutive weeks and the third within 15 days after the second.",
         servicesTitle: "Services included in the consultation",
         services: [
           "Complete energy assessment",
@@ -498,9 +498,9 @@ const TRANSLATIONS = {
         ],
         investmentTitle: "Investment",
         investment: [
-          "$80 USD",
+          "$120 USD for the complete pack.",
           "If you are an active member, you get a 30% discount.",
-          "Amounts expressed in US Dollars, payable in Dollars or Argentine Pesos at the official dollar rate."
+          "Amounts expressed in US dollars, payable in dollars or Argentine pesos at the official selling exchange rate."
         ],
         cta: "Book now",
         info: 'More Information',
@@ -1108,7 +1108,7 @@ const App: React.FC = () => {
             </div>
             
             <div className="p-6 md:p-10 overflow-y-auto flex-grow">
-              <p className="text-slate-600 leading-relaxed mb-10 text-lg">
+              <p className="text-slate-600 leading-relaxed mb-10 text-lg whitespace-pre-line">
                 {d.details.acupuntura.description}
               </p>
 
