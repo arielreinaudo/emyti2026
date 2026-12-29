@@ -141,6 +141,37 @@ export const EbooksPage: React.FC<EbooksPageProps> = ({
               facet6: '#c2410c'
             }
           }
+        },
+        {
+          id: 'salud_metabolica_emyti',
+          title: 'Tu camino hacia la salud metabólica',
+          subtitle: 'Principios y herramientas prácticas para cuidar tu salud a lo largo de la vida',
+          authors: 'DRA. ADRIANA ORTIZ Y ARIEL REINAUDO',
+          badge: 'MEDICINA FUNCIONAL Y METABÓLICA',
+          coverImage: '/assets/aistudio/cover_salud_metabolica.png',
+          pages: 'Formato PDF • 23 páginas',
+          pdfUrl: '/assets/aistudio/EMYTI___Tu_camino_hacia_la_salud_metabo_lica_9d1c4956.pdf',
+          synopsis: 'Una guía práctica elaborada por el equipo de EMYTI con principios y herramientas cotidianas para cuidar tu salud nutricional y metabólica a lo largo de la vida. Incluye pautas claras para armar tus platos, leer etiquetas, registrar tu temperatura basal, planificar tus compras y sostener hábitos de hidratación, movimiento, descanso y manejo de la tensión.',
+          keyTopics: [
+            'Los 12 principios de EMYTI y cómo medir y registrar correctamente tu temperatura basal al despertar.',
+            'Cómo armar tus platos (proteínas y vegetales), reconocer señales de hambre y saciedad, y leer etiquetas evitando los TAMAS.',
+            'Listas prácticas de compras para alimentos frescos, despensa y refrigerados, junto con estrategias de organización semanal.',
+            'Hábitos integrales de hidratación, movimiento para tu autonomía, descanso reparador y pausas conscientes para aliviar la tensión.'
+          ],
+          theme: {
+            accentColor: '#0f766e',
+            bgGradient: 'linear-gradient(145deg, #f0fdfa 0%, #ccfbf1 100%)',
+            badgeBg: 'bg-teal-50 border-teal-100 text-teal-700',
+            badgeText: 'text-teal-700',
+            polyhedronColors: {
+              facet1: '#14b8a6',
+              facet2: '#0f766e',
+              facet3: '#84cc16',
+              facet4: '#6366f1',
+              facet5: '#115e59',
+              facet6: '#2dd4bf'
+            }
+          }
         }
       ]
     : [
@@ -267,6 +298,37 @@ export const EbooksPage: React.FC<EbooksPageProps> = ({
               facet6: '#c2410c'
             }
           }
+        },
+        {
+          id: 'salud_metabolica_emyti',
+          title: 'Your Path to Metabolic Health',
+          subtitle: 'Principles and practical tools to care for your health throughout life',
+          authors: 'DRA. ADRIANA ORTIZ & ARIEL REINAUDO',
+          badge: 'FUNCTIONAL & METABOLIC MEDICINE',
+          coverImage: '/assets/aistudio/cover_salud_metabolica.png',
+          pages: 'PDF Format • 23 pages',
+          pdfUrl: '/assets/aistudio/EMYTI___Tu_camino_hacia_la_salud_metabo_lica_9d1c4956.pdf',
+          synopsis: 'A practical guide created by the EMYTI team with everyday principles and tools to care for your nutritional and metabolic health throughout life. Includes clear guidelines for building balanced plates, reading food labels, tracking basal temperature, planning groceries, and sustaining habits of hydration, movement, rest, and stress relief.',
+          keyTopics: [
+            'The 12 EMYTI principles and how to properly measure and track your morning basal body temperature.',
+            'How to build your plates (protein and vegetables), recognize hunger and satiety cues, and read labels while avoiding TAMAS.',
+            'Practical shopping lists for fresh foods, pantry, and refrigerated items, along with weekly meal planning strategies.',
+            'Holistic habits for hydration, movement for long-term autonomy, restorative sleep, and mindful pauses to release tension.'
+          ],
+          theme: {
+            accentColor: '#0f766e',
+            bgGradient: 'linear-gradient(145deg, #f0fdfa 0%, #ccfbf1 100%)',
+            badgeBg: 'bg-teal-50 border-teal-100 text-teal-700',
+            badgeText: 'text-teal-700',
+            polyhedronColors: {
+              facet1: '#14b8a6',
+              facet2: '#0f766e',
+              facet3: '#84cc16',
+              facet4: '#6366f1',
+              facet5: '#115e59',
+              facet6: '#2dd4bf'
+            }
+          }
         }
       ];
 
@@ -319,7 +381,7 @@ export const EbooksPage: React.FC<EbooksPageProps> = ({
           </p>
         </div>
 
-        {/* 4 Ebooks Grid */}
+        {/* Ebooks Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-10 mb-20">
           {ebooksData.map((ebook, index) => (
             <div
